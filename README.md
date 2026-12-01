@@ -50,8 +50,8 @@ ChatGPT 和 Claude 都不支持香港，而香港偏偏是机场节点最多、�
 | 排名 | 机场 | 线路 | 月付起价 | 折合最低 | 节点 | 优惠码 | 实测 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [闪跃](https://jichanghao.com/jichang/shanyue/) | IPLC 专线 | ¥24/月 | ¥8/月 | 50 个 | `shanyue` -20% | ✅ 07-18 |
-| 2 | [微风网络](https://jichanghao.com/jichang/weifeng/) | IPLC 专线 | ¥25/月 | ¥8.25/月 | 50 个 | `weifeng90` -10% | ✅ 07-19 |
-| 3 | [飞猫云](https://jichanghao.com/jichang/feimaoyun/) | IPLC 专线 | ¥25/月 | ¥7/月 | 41 个 | `flycat888` -20% | — |
+| 2 | [微风网络](https://jichanghao.com/jichang/weifeng/) ⚠️ [近期有反馈](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场) | IPLC 专线 | ¥25/月 | ¥8.25/月 | 50 个 | `weifeng90` -10% | ✅ 07-19 |
+| 3 | [飞猫云](https://jichanghao.com/jichang/feimaoyun/) ⚠️ [近期有反馈](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场) | IPLC 专线 | ¥25/月 | ¥7/月 | 41 个 | `flycat888` -20% | — |
 | 4 | [暮光加速](https://jichanghao.com/jichang/muguang/) | 部分套餐专线 | ¥20/月 | ¥9.08/月 | 60 个 | `mm88` -20% | ✅ 07-20 |
 | 5 | [大佬云](https://jichanghao.com/jichang/dageyun/) | IPLC/IEPL 专线 | ¥15/月 | ¥8/月 | 60 个 | `dly88` -30% | — |
 | 6 | [跨界云](https://jichanghao.com/jichang/kuajieyun/) | IPLC 专线 | ¥20/月 | ¥8/月 | 50 个 | `kuajie` -20% | ✅ 07-19 |
@@ -61,6 +61,8 @@ ChatGPT 和 Claude 都不支持香港，而香港偏偏是机场节点最多、�
 | 10 | [一翻云](https://jichanghao.com/jichang/yifanyun/) | IEPL 专线 | ¥20/月 | ¥8.17/月 | 55 个 | `1FLYYUN` -10% | — |
 
 "折合最低"是把季付、半年付、年付摊到每月后的最低价，多为年付小流量套餐。
+
+标 ⚠️ 的机场近期有用户反馈问题，详见[机场跑路名单](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场)，购买前请先看最新反馈，建议只买月付。
 
 ### 一、闪跃机场（IPLC 专线｜VLESS｜24元/月150GB｜已实测）
 
@@ -117,6 +119,7 @@ ChatGPT 和 Claude 都不支持香港，而香港偏偏是机场节点最多、�
 - **节点**：50 个，香港 15 个、台湾 5 个、新加坡 10 个、日本 10 个、美国 10 个
 - **协议**：VLESS
 - **设备数**：不限制
+- **⚠️ 近期有反馈**：近期有用户反馈使用问题，详见[机场跑路名单](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场)
 
 | 套餐 | 付款 | 价格 | 流量 | 折合每月 |
 | --- | --- | --- | --- | --- |
@@ -161,6 +164,7 @@ ChatGPT 和 Claude 都不支持香港，而香港偏偏是机场节点最多、�
 - **设备数**：不限制
 - **倍率**：所有节点 x1 倍率
 - **注意**：官网写 15 个地区，后台只有 4 个地区 41 个节点
+- **⚠️ 近期有反馈**：近期有用户反馈使用问题，详见[机场跑路名单](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场)
 
 | 套餐 | 付款 | 价格 | 流量 | 折合每月 |
 | --- | --- | --- | --- | --- |
@@ -519,20 +523,20 @@ ChatGPT 和 Claude 都不支持香港，而香港偏偏是机场节点最多、�
 
 | 排名 | 机场 | 线路 | 月付起价 | 折合最低 | 节点 | 优惠码 | 实测 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [唯兔云](https://jichanghao.com/jichang/weituyun/) | IPLC/IEPL 专线 | ¥19.9/月 | ¥6.66/月 | 67 个 | `weitu666` -10% | — |
-| 12 | [星岛梦](https://jichanghao.com/jichang/xingdaomeng/) | IPLC/IEPL 专线 | ¥25/月 | ¥8/月 | 71 个 | `2happy80` -20% | — |
+| 11 | [唯兔云](https://jichanghao.com/jichang/weituyun/) ⚠️ [近期有反馈](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场) | IPLC/IEPL 专线 | ¥19.9/月 | ¥6.66/月 | 67 个 | `weitu666` -10% | — |
+| 12 | [星岛梦](https://jichanghao.com/jichang/xingdaomeng/) ⚠️ [近期有反馈](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场) | IPLC/IEPL 专线 | ¥25/月 | ¥8/月 | 71 个 | `2happy80` -20% | — |
 | 13 | [U1S1](https://jichanghao.com/jichang/u1s1/) | BGP + 专线出口 | ¥20/月 | ¥8/月 | 66 个 | `U1S1` -20% | — |
-| 14 | [光速云](https://jichanghao.com/jichang/guangsuyun/) | IPLC/IEPL 专线 | ¥25/月 | ¥8.25/月 | 60 个 | `AMM` -15% | — |
-| 15 | [边缘节点](https://jichanghao.com/jichang/bianyuan/) | IPLC 专线 | ¥15/月 | ¥8.17/月 | 60 个 | `xk808` -20% | — |
+| 14 | [光速云](https://jichanghao.com/jichang/guangsuyun/) ⚠️ [近期有反馈](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场) | IPLC/IEPL 专线 | ¥25/月 | ¥8.25/月 | 60 个 | `AMM` -15% | — |
+| 15 | [边缘节点](https://jichanghao.com/jichang/bianyuan/) ⚠️ [近期有反馈](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场) | IPLC 专线 | ¥15/月 | ¥8.17/月 | 60 个 | `xk808` -20% | — |
 | 16 | [二猫云](https://jichanghao.com/jichang/ermaoyun/) | IEPL 专线 | ¥20/月 | ¥8/月 | 60 个 | `Tizizhinan` -20% | — |
 | 17 | [宇宙云](https://jichanghao.com/jichang/yuzhouyun/) | IEPL 专线 | ¥25/月 | ¥8/月 | 60 个 | `YUZHOU553` -20% | — |
 | 18 | [快狸](https://jichanghao.com/jichang/kuaili/) | IEPL 专线 | ¥15/月 | ¥10/月 | 60 个 | `kuaili996` -10% | — |
 | 19 | [Sogo云](https://jichanghao.com/jichang/sogoyun/) | IPLC/IEPL 专线 | ¥25/月 | ¥8.17/月 | 60 个 | `SOGO10000` -10% | — |
 | 20 | [可信云](https://jichanghao.com/jichang/kexinyun/) | IEPL 专线 | ¥15/月 | ¥8/月 | 60 个 | — | — |
 | 21 | [全球云](https://jichanghao.com/jichang/quanqiuyun/) | BGP + 专线出口 | ¥20/月 | ¥8.25/月 | 12 个 | `qq88` -10% | — |
-| 22 | [极连云](https://jichanghao.com/jichang/jilianyun/) | IPLC 专线 | ¥18/月 | ¥8/月 | 67 个 | `JLY888` -20% | — |
+| 22 | [极连云](https://jichanghao.com/jichang/jilianyun/) ⚠️ [近期有反馈](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场) | IPLC 专线 | ¥18/月 | ¥8/月 | 67 个 | `JLY888` -20% | — |
 | 23 | [光年梯](https://jichanghao.com/jichang/guangnianti/) | IPLC 专线 | ¥18/月 | ¥7.42/月 | 69 个 | — | — |
-| 24 | [速界](https://jichanghao.com/jichang/sujie/) | IPLC 专线 | ¥15/月 | ¥7.5/月 | 60 个 | — | — |
+| 24 | [速界](https://jichanghao.com/jichang/sujie/) ⚠️ [近期有反馈](https://shanyue2k.github.io/jichang-paolu/#近期出问题的机场) | IPLC 专线 | ¥15/月 | ¥7.5/月 | 60 个 | — | — |
 | 25 | [Flyv](https://jichanghao.com/jichang/flyv/) | BGP + 专线出口 | ¥25/月 | ¥8.25/月 | 60 个 | `fly1111` -20% | — |
 | 26 | [梯子云](https://jichanghao.com/jichang/tiziyun/) | 部分套餐专线 | ¥25/月 | ¥7.42/月 | 60 个 | — | — |
 | 27 | [浪网](https://jichanghao.com/jichang/langwang/) | 部分套餐专线 | ¥30/月 | ¥9.92/月 | 60 个 | `lw888` -20% | — |
