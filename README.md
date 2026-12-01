@@ -1,8 +1,8 @@
-# 2026 机场推荐（11 月更新）：10 家主推机场实测、价格与优惠码
+# 2026 机场推荐（12 月更新）：10 家主推机场实测、价格与优惠码
 
-> 整理 29 家主流机场的官网套餐、后台节点、线路和协议，其中 7 家由站长用自己买的订阅实测，附原始测速截图。没测过的机场不写速度。每月核对一次价格和优惠码。完整资料与互动选机场见 **[机场好 jichanghao.com](https://jichanghao.com/)**。
+> 整理 31 家主流机场的官网套餐、后台节点、线路和协议，其中 7 家由站长用自己买的订阅实测，附原始测速截图。没测过的机场不写速度。每月核对一次价格和优惠码。完整资料与互动选机场见 **[机场好 jichanghao.com](https://jichanghao.com/)**。
 
-最后更新：2026-11-05 · 价格以各机场官网为准 · 📢 Telegram 频道 [t.me/jichanghao](https://t.me/jichanghao) · 交流群 [t.me/jichanghaoqun](https://t.me/jichanghaoqun)
+最后更新：2026-12-01 · 价格以各机场官网为准 · 📢 Telegram 频道 [t.me/jichanghao](https://t.me/jichanghao) · 交流群 [t.me/jichanghaoqun](https://t.me/jichanghaoqun)
 
 **目录：** [买机场前要知道的几件事](#买机场前要知道的几件事) · [客户端推荐](#机场客户端推荐) · [机场推荐 10 家](#机场推荐主推与次推-10-家) · [站长实测汇总](#站长实测汇总) · [两家机场对比](#两家机场对比) · [其他机场](#其他机场) · [按需求挑机场](#按需求挑机场) · [常见问题](#常见问题)
 
@@ -515,7 +515,7 @@ ChatGPT 和 Claude 都不支持香港，而香港偏偏是机场节点最多、�
 
 ## 其他机场
 
-下面 19 家也整理了完整的套餐和节点资料，点名字可以看详情：
+下面 21 家也整理了完整的套餐和节点资料，点名字可以看详情：
 
 | 排名 | 机场 | 线路 | 月付起价 | 折合最低 | 节点 | 优惠码 | 实测 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -538,6 +538,8 @@ ChatGPT 和 Claude 都不支持香港，而香港偏偏是机场节点最多、�
 | 27 | [浪网](https://jichanghao.com/jichang/langwang/) | 部分套餐专线 | ¥30/月 | ¥9.92/月 | 60 个 | `lw888` -20% | — |
 | 28 | [灵动云](https://jichanghao.com/jichang/lingdongyun/) | IPLC/IEPL 专线 | ¥20/月 | ¥8.25/月 | 60 个 | `wsj888` -20% | — |
 | 29 | [隐形人](https://jichanghao.com/jichang/yinxingren/) | 部分套餐专线 | ¥24/月 | ¥9.08/月 | 60 个 | `Double1` -12% | — |
+| 30 | [榴莲云](https://jichanghao.com/jichang/liulianyun/) | IPLC 专线 | ¥24/月 | ¥8/月 | 50 个 | `ll88` -30% | — |
+| 31 | [闪电鼠](https://jichanghao.com/jichang/shandianshu/) | IPLC/IEPL 专线 | ¥19.88/月 | ¥8/月 | 48 个 | `sd88` -20% | — |
 
 ## 按需求挑机场
 
